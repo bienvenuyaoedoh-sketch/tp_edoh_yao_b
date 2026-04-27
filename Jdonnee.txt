@@ -1,0 +1,21 @@
+  
+## Exemple de dataset (data/fraud_dataset.csv)
+
+#Voici un petit jeu de données pour tester :
+Transaction_ID,User_ID,Transaction_Amount,Transaction_Type,Location,Fraudulent
+T1,1001,500,ATM Withdrawal,Lome,0
+T2,1002,1500,Online Payment,Lagos,1
+T3,1003,200,POS Payment,Accra,0 
+T4,1004,3000,Online Payment,Lome,1
+T5,1005,100,ATM Withdrawal,Cotonou,0
+T6,1006,2500,POS Payment,Lagos,1
+T7,1007,120,ATM Withdrawal,Accra,0
+T8,1008,4000,Online Payment,Lome,1
+
+
+## requirements.txt
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn   
